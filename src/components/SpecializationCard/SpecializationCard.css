@@ -1,0 +1,58 @@
+/* .specialization-card img{
+    width:50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-bottom: 16px;
+} */
+ .specialization-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    width: 100%;
+    min-height: 280px;
+    padding: 30px 25px;
+
+    background-color: #fff9f3;
+    border-radius: 18px;
+    box-sizing: border-box;
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.specialization-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.specialization-card__icon {
+    width: 75px;
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.specialization-card__icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.specialization-card h2 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #333;
+    margin: 0 0 12px;
+}
+
+.specialization-card p {
+    font-size: 15px;
+    line-height: 1.6;
+    font-weight: 400;
+    color: #555;
+    margin: 0;
+}

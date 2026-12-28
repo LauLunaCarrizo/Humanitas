@@ -1,0 +1,436 @@
+
+/* =========================
+   INICIO
+========================= */
+
+.home {
+  position: relative;
+  width: 100%;
+  min-height: 850px;
+  min-height: 100vh;
+
+  background-color: #F4D7BD;
+
+  overflow: hidden;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  padding: 125px 7% 30px;
+  box-sizing: border-box;
+}
+
+/* =========================
+   FORMAS DE FONDO
+========================= */
+
+.home-background-shape {
+  position: absolute;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.shape-one {
+  width: 600px;
+  height: 600px;
+
+  background-color: #E8A86E;
+
+  border-radius: 47% 53% 63% 37% / 40% 42% 58% 60%;
+
+  top: -300px;
+  left: -200px;
+
+  transform: rotate(25deg);
+  opacity: 0.45;
+}
+
+.shape-two {
+  width: 450px;
+  height: 650px;
+
+  background-color: #FFF9F3;
+
+  border-radius: 50% 50% 10% 90% / 45% 40% 60% 55%;
+
+  bottom: -350px;
+  left: 25%;
+
+  transform: rotate(-35deg);
+  opacity: 0.65;
+}
+
+.shape-three {
+  width: 300px;
+  height: 300px;
+
+  border: 2px solid rgba(140, 78, 45, 0.25);
+
+  border-radius: 50%;
+
+  top: 18%;
+  right: 7%;
+}
+
+/* =========================
+   CONTENEDOR
+========================= */
+
+.home-container {
+  position: relative;
+  z-index: 2;
+
+  width: 100%;
+  max-width: 1450px;
+
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+
+  align-items: center;
+  gap: 30px;
+}
+
+/* =========================
+   TEXTO
+========================= */
+
+.home-content {
+  position: relative;
+  z-index: 3;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.home-eyebrow {
+  font-size: 12px;
+  font-weight: 700;
+
+  letter-spacing: 3px;
+
+  color: #8C4E2D;
+
+  margin-bottom: 35px;
+}
+
+.home-content h1 {
+  color: #493629;
+
+  font-size: clamp(48px, 5.3vw, 78px);
+  font-weight: 700;
+
+  line-height: 1.04;
+  letter-spacing: -3px;
+
+  margin: 0;
+}
+
+.home-highlight {
+  color: #A66B43;
+  font-style: italic;
+  font-weight: 500;
+}
+
+/* =========================
+   DESCRIPCIÓN
+========================= */
+
+.home-description {
+  display: flex;
+  align-items: stretch;
+
+  gap: 18px;
+
+  max-width: 490px;
+
+  margin-top: 35px;
+}
+
+.home-description-line {
+  width: 3px;
+  flex-shrink: 0;
+
+  background-color: #A66B43;
+
+  border-radius: 5px;
+}
+
+.home-description p {
+  color: #72533F;
+
+  font-size: 17px;
+  line-height: 1.7;
+
+  margin: 0;
+}
+
+/* =========================
+   BOTONES
+========================= */
+
+.home-actions {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+
+  margin-top: 35px;
+}
+
+.home-button {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+
+  padding: 16px 23px;
+
+  background-color: #8C4E2D;
+  color: #FFF9F3;
+
+  border-radius: 5px;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  text-decoration: none;
+
+  transition: all 0.3s ease;
+}
+
+.home-button:hover {
+  background-color: #493629;
+  transform: translateY(-4px);
+}
+
+.home-button span {
+  font-size: 19px;
+}
+
+.home-link {
+  color: #493629;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  text-decoration: none;
+
+  border-bottom: 1px solid #A66B43;
+  padding-bottom: 5px;
+
+  transition: color 0.3s ease;
+}
+
+.home-link:hover {
+  color: #A66B43;
+}
+
+/* =========================
+   LOGO
+========================= */
+
+.home-visual {
+  position: relative;
+
+  width: 100%;
+  min-height: 560px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.home-visual-shape {
+  position: absolute;
+
+  width: min(90%, 540px);
+  aspect-ratio: 0.88;
+
+  background-color: #E8A86E;
+
+  border-radius: 57% 43% 36% 64% / 43% 35% 65% 57%;
+
+  transform: rotate(-12deg);
+
+  box-shadow: 15px 25px 50px rgba(73, 54, 41, 0.08);
+}
+
+.home-visual-circle {
+  position: absolute;
+
+  width: 190px;
+  height: 190px;
+
+  background-color: #FFF9F3;
+
+  border-radius: 50%;
+
+  top: 4%;
+  right: 2%;
+
+  opacity: 0.9;
+}
+
+.home-logo-wrapper {
+  position: relative;
+  z-index: 2;
+
+  width: 75%;
+  max-width: 430px;
+  aspect-ratio: 1 / 1;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.home-logo {
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+
+  filter: drop-shadow(0 12px 15px rgba(73, 54, 41, 0.08));
+}
+
+.home-visual-caption {
+  position: absolute;
+
+  bottom: 2%;
+  right: 0;
+
+  color: #493629;
+
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+
+  line-height: 1.8;
+  text-align: right;
+}
+
+/* =========================
+   FRANJA INFERIOR
+========================= */
+
+.home-footer {
+  position: relative;
+  z-index: 2;
+
+  width: 100%;
+  max-width: 1450px;
+
+  margin: 50px auto 0;
+
+  padding-top: 22px;
+
+  border-top: 1px solid rgba(140, 78, 45, 0.3);
+
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+
+  color: #72533F;
+
+  font-size: 11px;
+  font-weight: 700;
+
+  letter-spacing: 2px;
+}
+
+/* =========================
+   TABLETS
+========================= */
+
+@media (max-width: 950px) {
+
+  .home {
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+
+  .home-container {
+    grid-template-columns: 1fr 0.85fr;
+    gap: 10px;
+  }
+
+  .home-content h1 {
+    font-size: 52px;
+  }
+
+  .home-visual {
+    min-height: 450px;
+  }
+
+}
+
+/* =========================
+   CELULARES
+========================= */
+
+@media (max-width: 650px) {
+
+  .home {
+    min-height: auto;
+    padding: 125px 25px 30px;
+  }
+
+  .home-container {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .home-content h1 {
+    font-size: clamp(42px, 11vw, 58px);
+    letter-spacing: -2px;
+  }
+
+  .home-eyebrow {
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+  }
+
+  .home-description {
+    margin-top: 25px;
+  }
+
+  .home-description p {
+    font-size: 15px;
+  }
+
+  .home-actions {
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 25px;
+  }
+
+  .home-visual {
+    min-height: 350px;
+    margin-top: 15px;
+  }
+
+  .home-visual-shape {
+    width: 75%;
+  }
+
+  .home-logo-wrapper {
+    width: 65%;
+  }
+
+  .home-visual-circle {
+    width: 110px;
+    height: 110px;
+  }
+
+  .home-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+    margin-top: 35px;
+    font-size: 10px;
+  }
+
+}

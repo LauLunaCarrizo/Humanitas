@@ -1,0 +1,196 @@
+
+.contact-us {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    width: 100%;
+    padding: 130px 0 60px;
+    box-sizing: border-box;
+    background-color: #F4D7BD;
+    gap: 70px;
+}
+
+/* Logo */
+
+.contact-us-section-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 0 1 380px;
+}
+
+
+.nav-logo-contact-us {
+    width: 380px;
+    height: 380px;
+    object-fit: contain;
+}
+
+/* Formulario */
+
+.contact-us-section-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 450px;
+    flex-shrink: 0;
+    padding: 35px;
+    margin: 0;
+    background-color: #FFF9F3;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.10);
+    box-sizing: border-box;
+}
+.contact-us-header {
+    text-align: center;
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+.contact-us-header h2 {
+    font-size: 30px;
+    color: #493629;
+    margin: 0 0 10px;
+}
+
+.contact-us-header p {
+    font-size: 15px;
+    color: #72533F;
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* Campos */
+
+.contact-us-form {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    height: auto;
+    gap: 10px;
+}
+
+.contact-us-form label {
+    font-size: 15px;
+    font-weight: 600;
+    color: #493629;
+    margin-top: 5px;
+}
+
+.contact-us-form input,
+.contact-us-form select,
+.contact-us-form textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #D9B99F;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    color: #333;
+    font-family: inherit;
+    font-size: 14px;
+    box-sizing: border-box;
+    outline: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.contact-us-form input,
+.contact-us-form select {
+    height: 44px;
+}
+
+.contact-us-form textarea {
+    min-height: 110px;
+    resize: vertical;
+    border-radius: 10px;
+}
+
+.contact-us-form input:focus,
+.contact-us-form select:focus,
+.contact-us-form textarea:focus {
+    border-color: #C47D4C;
+    box-shadow: 0 0 0 3px rgba(196, 125, 76, 0.15);
+}
+
+.contact-us-form input::placeholder,
+.contact-us-form textarea::placeholder {
+    color: #A99A8F;
+}
+
+/* Botón */
+
+.contact-us-form button {
+    width: 100%;
+    height: 46px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 10px;
+    background-color: #E8A86E;
+    color: #33251C;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.contact-us-form button:hover {
+    background-color: #D99154;
+    transform: translateY(-2px);
+}
+
+.contact-us-form button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Mensaje de éxito */
+
+.contact-success {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-color: #F4D7BD;
+    color: #493629;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+/* Responsive */
+
+@media (max-width: 850px) {
+    .contact-us {
+        flex-direction: column;
+        gap: 20px;
+        padding: 120px 20px 50px;
+    }
+
+    .nav-logo-contact-us {
+        width: 200px;
+        height: 200px;
+    }
+
+    .contact-us-section-form {
+        width: 100%;
+        max-width: 450px;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-logo-contact-us {
+        width: 150px;
+        height: 150px;
+    }
+
+    .contact-us-section-form {
+        padding: 25px 20px;
+    }
+
+    .contact-us-header h2 {
+        font-size: 25px;
+    }
+}
