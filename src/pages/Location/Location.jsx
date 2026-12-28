@@ -23,17 +23,17 @@ export default function Location() {
 
                         <div className="location-item">
                             <h3>📍 Dirección</h3>
-                            <p>Dirección de la oficina</p>
+                            <p>Alvear 645, villa Carlos Paz</p>
                         </div>
 
                         <div className="location-item">
                             <h3>🕒 Horarios</h3>
-                            <p>Horarios de atención</p>
+                            <p>A determinar con cita previa</p>
                         </div>
 
                         <div className="location-item">
                             <h3>📞 Contacto</h3>
-                            <p>Teléfono de contacto</p>
+                            <p>Proximamente...</p>
                         </div>
 
                     </div>
