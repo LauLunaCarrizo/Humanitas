@@ -10,25 +10,25 @@ const specializations =[
         id:1,
         specialty: 'Psicología',
         image: psychology,
-        text: 'Evaluacion, orientación y acompañamiento psicologico.'
+        text: 'Evaluacion - Orientacion - Psicoterapia - Pericias - Camara Gesell'
     },
     {
         id:2,
         specialty: 'Psiquiatría',
         image: psychiatry,
-        text: 'Evaluacion, diagnostico y abordaje de la salud mental'
+        text: 'Evaluacion - Diagnostico - Tratamiento - Pericias'
     },
     {
         id:3,
         specialty: 'Trabajo Social',
         image: socialWork,
-        text: 'Intervencion, orientacion y acompañamiento social.'
+        text: 'Intervencion - Asesoramiento - Orientacion  - Gestion'
     },
     {
         id:4,
         specialty: 'Abogacía',
         image: advocacy,
-        text: 'Asesoramiento y orientacion júridica.'
+        text: 'Asesoramiento - Intervención multifuero especialmente en derecho penal'
     },
 
 ];
